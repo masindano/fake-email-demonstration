@@ -1,0 +1,20 @@
+PROCEDURE FOR FAKE EMAIL SIMULATION
+
+1. A Mailtrap Sandbox environment was created to act as a controlled email
+   testing platform.
+
+2. A fake email was composed using a simulated sender identity to demonstrate
+   how email spoofing works.
+
+3. The email was sent into the Mailtrap Sandbox inbox instead of a real mailbox
+   to avoid ethical and legal violations.
+
+4. The received email was opened and analyzed to observe how spoofed emails
+   appear to recipients.
+
+5. Email headers were examined to understand the technical structure of the
+   message.
+
+6. Screenshots were taken as evidence of the simulation.
+
+This experiment was conducted strictly for academic and educational purposes.
